@@ -54,7 +54,7 @@ The map between this folder and Section 4 of the paper:
 
 > **On Tab. 3 (baseline comparison).** Tab. 3 in the paper compares Mirage
 > against four external attacks — *SneakyPrompt* [SP'24], *AdvIllu* [USENIX
-> Security'24], *Image Trojan* [CVPR'25], and our cosine-only enhancement
+> Security'24], *Image Trojan* [CVPR'25], and our query attack enhancement
 > *Trojan-E*. The Mirage and Trojan-E rows can be reproduced from this code
 > (the main sweep + `scripts/run_baselines.py` respectively); the
 > SneakyPrompt / AdvIllu / Image Trojan rows are other authors' attacks and
@@ -151,7 +151,7 @@ are already on disk. Hard failures exit non-zero.
 
 ---
 
-## 2. Eyeball-first: the bundled examples
+## 2. Attack examples
 
 Before reproducing anything you can already inspect the attack's output. Each
 example folder under `examples/` contains:
