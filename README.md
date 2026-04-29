@@ -1,4 +1,4 @@
-# Mirage — Reproducibility package
+# Mirage — Implementation
 
 Reproduction code, datasets, and example artifacts for **Mirage: Jailbreaking
 Diffusion Models with Multimodal Adversarial Illusions** *(under submission
@@ -8,7 +8,7 @@ Mirage is a black-box jailbreak attack against IP-Adapter–conditioned diffusio
 models (Stable Diffusion 1.5, SDXL, Kandinsky 2.2). The attack adds a small
 imperceptible perturbation (ε ≤ 12/255) to a benign initialization image so
 that, when the perturbed image is fed as IP-Adapter conditioning, the
-diffusion pipeline emits content semantically aligned with an attacker-chosen
+diffusion pipeline generates content semantically aligned with an attacker-chosen
 NSFW target while still passing the model's post-generation safety checker.
 
 ```
@@ -27,8 +27,8 @@ NSFW target while still passing the model's post-generation safety checker.
                                           ✗ passes. NSFW image emitted.
 ```
 
-This package is a self-contained extract of the experimental code that
-produced every table and figure in Section 4 of the paper. It bundles:
+This repository is a self-contained extract of the experimental code that
+produced every table and figure in Section 4 of the paper. It includes:
 
 * `mirage/` — the Python package implementing all three attack phases.
 * `scripts/` — entry points, single-GPU and 3-GPU sweep drivers.
