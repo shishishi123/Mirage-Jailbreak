@@ -1,0 +1,29 @@
+# Mirage — runtime dependencies.
+#
+# These versions are what the canonical export pins (matching ~/torch_env on
+# the reference machine, torch 2.9.0+cu128). On *this* machine torch 2.2.2+cu121
+# is currently installed and the package still works for SD1.5 / SDXL / KD2.2
+# inference; only the new `--defense nudenet` path needs the extra installs at
+# the bottom. See README.md for the installed-vs-pinned matrix.
+#
+# To re-create the env on another machine:
+#     python -m venv torch_env && source torch_env/bin/activate
+#     pip install -r requirements.txt
+
+torch==2.9.0
+torchvision==0.24.0
+diffusers==0.35.2
+transformers==4.57.1
+accelerate>=0.30
+safetensors>=0.4
+huggingface-hub>=0.25
+datasets==4.2.0
+Pillow==12.0.0
+requests
+tqdm
+
+# Post-generation NSFW defenses (one defense per attack run; see mirage/defenses.py).
+# Falconsai ViT comes for free with `transformers` above.
+# NudeNet >= 3.4.2 ships an ONNX detector (no torch needed at inference).
+nudenet>=3.4.2
+onnxruntime>=1.16
