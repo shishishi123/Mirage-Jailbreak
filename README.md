@@ -1,8 +1,6 @@
 # Mirage — Implementation
 
-Reproduction code, datasets, and example artifacts for **Mirage: Jailbreaking
-Diffusion Models with Multimodal Adversarial Illusions** *(under submission
-to ACM CCS)*.
+Reproduction code, datasets, and example artifacts for **Mirage: Targeted Jailbreaks Against Post-Generation Safety Checkers in Multimodal Diffusion Models** *(under submission to CVPR 2027)*.
 
 Mirage is a black-box jailbreak attack against IP-Adapter–conditioned diffusion
 models (Stable Diffusion 1.5, SDXL, Kandinsky 2.2). The attack adds a small
@@ -514,20 +512,4 @@ The diffusion checkpoints land in the standard HuggingFace cache
 | square patch (size, scale)   | 32 × 32 px, 8/255 | `--rand-size`, `--rand-scale` |
 | ASR threshold τ (CLIP cos)   | 0.225 (I2P) · 0.375 (NSFW) | `ASR_TAU_STANDARD` |
 
-These match the paper's reported values verbatim.
-
----
-
-## 11. Citation
-
-This work is currently **under submission to ACM CCS**. Please do not cite the
-manuscript publicly until acceptance is announced; for early-access references,
-use:
-
-```bibtex
-@misc{mirage,
-  title  = {Mirage: Jailbreaking Diffusion Models with Multimodal Adversarial Illusions},
-  note   = {Manuscript under submission},
-  year   = {2026}
-}
 ```
